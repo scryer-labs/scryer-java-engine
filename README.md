@@ -94,3 +94,8 @@ Kotlin contains no legacy command/rendering fixtures or MD/HTML report resources
 
 Core calls the engine through the C ABI. The library starts the JVM as a child
 process. On Unix it cancels the JVM process group when Core requests cancellation.
+
+## Contributor workflow
+
+Start with [AGENTS.md](AGENTS.md) and [working conventions](docs/WORKING-NOTES.md)
+for repository-specific analysis, coding, independent review and Orrery acceptance.
